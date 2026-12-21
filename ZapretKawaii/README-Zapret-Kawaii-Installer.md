@@ -1,5 +1,9 @@
 # Каваи-оболочка Zapret2 — тёмная тема «скрытная тёмная летучая мышка»
 
+![Маскот тёмной темы — летучая мышка](assets/kawaii-bat.png)
+
+![Маскот светлой темы — привидение](assets/kawaii-ghost.png)
+
 Установщик и файлы темы для **Zapret2 v22.0.1.15** (PyQt6 / QFluentWidgets / PyInstaller,
 `R:\Dev\_internal\Zapret.exe`, настройки `R:\Dev\settings\settings.json`).
 
@@ -21,10 +25,12 @@ ZapretKawaii/
   assets/
     ZapretKawaii.ps1              лаунчер темы (ставится в settings\kawaii\)
     kawaii-bat.svg                маскот тёмной темы (прозрачный фон)
+    kawaii-bat.png                предпросмотр маскота тёмной темы
     kawaii-bat.ico                иконка ярлыков
     kawaii-dark.json              allowlist темы: display_mode/accent_color/follow_windows_accent
     kawaii-dark.qss               тёмный QSS (мышка в углу QMainWindow/QDialog)
     kawaii-ghost.svg              маскот светлой темы (референс)
+    kawaii-ghost.png              предпросмотр маскота светлой темы
     kawaii-ghost.ico              иконка ярлыков
     kawaii-light.json             референс светлой темы
     kawaii-light.qss              референс светлого QSS
