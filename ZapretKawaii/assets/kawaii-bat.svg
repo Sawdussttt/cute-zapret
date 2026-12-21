@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="170" viewBox="0 0 240 190" fill="none">
+  <!-- kawaii-bat.svg — скрытная тёмная летучая мышка (каваи-маскот тёмной темы Zapret2)
+       Прозрачный фон, стикер-контур. Использование: background-image, правый нижний угол. -->
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#57455F"/>
+      <stop offset="1" stop-color="#4A3A50"/>
+    </linearGradient>
+    <linearGradient id="wingGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#9C82A8"/>
+      <stop offset="1" stop-color="#8B7098"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== стикер-контур (единая лавандовая обёртка силуэта) ===== -->
+  <g stroke="#E8BFE7" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" fill="#E8BFE7">
+    <path d="M 86 70 C 76 46 66 26 63 15 C 61 8 68 6 73 13 C 86 32 104 43 120 47 Z"/>
+    <path d="M 154 70 C 164 46 174 26 177 15 C 179 8 172 6 167 13 C 154 32 136 43 120 47 Z"/>
+    <path d="M 66 86 C 48 76 30 62 13 52 C 11 72 12 88 18 102 Q 24 130 46 118 Q 56 144 74 132 Z"/>
+    <path d="M 174 86 C 192 76 210 62 227 52 C 229 72 228 88 222 102 Q 216 130 194 118 Q 184 144 166 132 Z"/>
+    <path d="M 94 156 C 86 164 85 178 95 181 C 105 184 114 176 113 163 Z"/>
+    <path d="M 146 156 C 154 164 155 178 145 181 C 135 184 126 176 127 163 Z"/>
+    <path d="M 60 112 C 60 82 78 60 100 53 Q 104 46 108 51 Q 113 45 117 50 Q 122 45 126 51 Q 130 47 134 53 C 156 58 182 80 182 112 C 182 148 155 170 121 170 C 87 170 60 148 60 112 Z"/>
+  </g>
+
+  <!-- ===== крылья ===== -->
+  <g>
+    <path d="M 66 86 C 48 76 30 62 13 52 C 11 72 12 88 18 102 Q 24 130 46 118 Q 56 144 74 132 Z"
+          fill="url(#wingGrad)" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 174 86 C 192 76 210 62 227 52 C 229 72 228 88 222 102 Q 216 130 194 118 Q 184 144 166 132 Z"
+          fill="url(#wingGrad)" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- лучи перепонок -->
+    <g stroke="#351E32" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.7">
+      <path d="M 64 92 C 48 88 32 84 18 92"/>
+      <path d="M 66 98 C 58 102 50 108 44 116"/>
+      <path d="M 68 104 C 67 112 67 122 68 130"/>
+      <path d="M 176 92 C 192 88 208 84 222 92"/>
+      <path d="M 174 98 C 182 102 190 108 196 116"/>
+      <path d="M 172 104 C 173 112 173 122 172 130"/>
+    </g>
+  </g>
+
+  <!-- ===== уши ===== -->
+  <g>
+    <path d="M 86 70 C 76 46 66 26 63 15 C 61 8 68 6 73 13 C 86 32 104 43 120 47 Z"
+          fill="#513F55" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 154 70 C 164 46 174 26 177 15 C 179 8 172 6 167 13 C 154 32 136 43 120 47 Z"
+          fill="#513F55" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 87 61 C 79 45 72 30 70 21 C 69 16 73 16 76 22 C 87 39 102 48 114 51 Z" fill="#DBA4D3"/>
+    <path d="M 153 61 C 161 45 168 30 170 21 C 171 16 167 16 164 22 C 153 39 138 48 126 51 Z" fill="#DBA4D3"/>
+  </g>
+
+  <!-- ===== лапки ===== -->
+  <g fill="#513F55" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M 94 156 C 86 164 85 178 95 181 C 105 184 114 176 113 163 Z"/>
+    <path d="M 146 156 C 154 164 155 178 145 181 C 135 184 126 176 127 163 Z"/>
+  </g>
+
+  <!-- ===== тело ===== -->
+  <path d="M 60 112 C 60 82 78 60 100 53 Q 104 46 108 51 Q 113 45 117 50 Q 122 45 126 51 Q 130 47 134 53 C 156 58 182 80 182 112 C 182 148 155 170 121 170 C 87 170 60 148 60 112 Z"
+        fill="url(#bodyGrad)" stroke="#351E32" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- ===== мордочка ===== -->
+  <g>
+    <!-- щёчки -->
+    <ellipse cx="80" cy="124" rx="11.5" ry="7.5" fill="#E8A7C8" opacity="0.85"/>
+    <ellipse cx="162" cy="124" rx="11.5" ry="7.5" fill="#E8A7C8" opacity="0.85"/>
+    <!-- глаза -->
+    <ellipse cx="100" cy="105" rx="10.5" ry="12.5" fill="#351E32"/>
+    <ellipse cx="142" cy="105" rx="10.5" ry="12.5" fill="#351E32"/>
+    <circle cx="104" cy="99.5" r="3.6" fill="#FFFFFF"/>
+    <circle cx="138" cy="99.5" r="3.6" fill="#FFFFFF"/>
+    <circle cx="96" cy="110.5" r="2" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="146" cy="110.5" r="2" fill="#FFFFFF" opacity="0.85"/>
+    <!-- открытая улыбка с клыками -->
+    <path d="M 105 118 C 111 114.5 131 114.5 137 118 C 136 135 129 143 121 143 C 113 143 106 135 105 118 Z"
+          fill="#CA7DAC" stroke="#351E32" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 113 134 C 116 140.5 126 140.5 129 134 C 126 137.5 116 137.5 113 134 Z" fill="#E493BE"/>
+    <path d="M 107.5 117 L 111.5 126.5 L 115 116.5 Z" fill="#FFF8FC"/>
+    <path d="M 127 116.5 L 130.5 126.5 L 134.5 117 Z" fill="#FFF8FC"/>
+  </g>
+</svg>
