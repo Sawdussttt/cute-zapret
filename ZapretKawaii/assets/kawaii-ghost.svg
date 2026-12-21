@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="170" viewBox="0 0 240 190" fill="none">
+  <!-- kawaii-ghost.svg — милое привидение (маскот светлой темы Zapret2)
+       РЕФЕРЕНС: устанавливается только при отсутствии файла. Прозрачный фон. -->
+  <defs>
+    <linearGradient id="ghostGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDFE"/>
+      <stop offset="1" stop-color="#F6E8F1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== стикер-контур ===== -->
+  <g stroke="#E85484" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" fill="#E85484">
+    <path d="M 62 92
+             C 62 48 88 24 121 24
+             C 154 24 180 48 180 92
+             L 180 146
+             Q 180 160 168 156
+             Q 158 170 146 160
+             Q 136 172 126 162
+             Q 116 172 106 160
+             Q 94 170 84 156
+             Q 72 160 62 150
+             Z"/>
+    <path d="M 64 96 C 50 92 42 100 46 112 C 49 121 58 122 64 116 Z"/>
+    <path d="M 178 96 C 192 92 200 100 196 112 C 193 121 184 122 178 116 Z"/>
+  </g>
+
+  <!-- ===== тело ===== -->
+  <g>
+    <path d="M 62 92
+             C 62 48 88 24 121 24
+             C 154 24 180 48 180 92
+             L 180 146
+             Q 180 160 168 156
+             Q 158 170 146 160
+             Q 136 172 126 162
+             Q 116 172 106 160
+             Q 94 170 84 156
+             Q 72 160 62 150
+             Z"
+          fill="url(#ghostGrad)" stroke="#E85484" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- ручки -->
+    <path d="M 64 96 C 50 92 42 100 46 112 C 49 121 58 122 64 116 Z"
+          fill="url(#ghostGrad)" stroke="#E85484" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 178 96 C 192 92 200 100 196 112 C 193 121 184 122 178 116 Z"
+          fill="url(#ghostGrad)" stroke="#E85484" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ===== мордочка ===== -->
+  <g>
+    <ellipse cx="98" cy="92" rx="9.5" ry="11.5" fill="#3D2233"/>
+    <ellipse cx="144" cy="92" rx="9.5" ry="11.5" fill="#3D2233"/>
+    <circle cx="101.5" cy="87" r="3.2" fill="#FFFFFF"/>
+    <circle cx="140.5" cy="87" r="3.2" fill="#FFFFFF"/>
+    <circle cx="95" cy="97" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="147" cy="97" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <!-- щёчки -->
+    <ellipse cx="82" cy="108" rx="10" ry="6.5" fill="#F4B8CC" opacity="0.9"/>
+    <ellipse cx="160" cy="108" rx="10" ry="6.5" fill="#F4B8CC" opacity="0.9"/>
+    <!-- улыбка с маленьким клыком -->
+    <path d="M 110 108 C 116 116 126 116 132 108" stroke="#3D2233" stroke-width="3.5"
+          stroke-linecap="round" fill="none"/>
+    <path d="M 117 113.5 L 119.5 119 L 122 113.5 Z" fill="#FFF8FC" stroke="#3D2233" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

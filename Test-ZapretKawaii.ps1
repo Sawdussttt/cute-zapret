@@ -683,16 +683,21 @@ try {
         # D8: другие блоки не постравали
         $afterMap = Get-JsonTypeMap -Object $checkObj
         $mapProblems = Compare-JsonMaps -Before $pristineMap -After $afterMap
-        # новые созданные самим тестом пути допустимы, если их добавили осознанно
-        if ($applyInfo -and $applyInfo.Created) {
-            $mapProblems = @($mapProblems | Where-Object {
-                $isCreated = $false
+        # Поля темы (display_mode/accent_color/follow_windows_accent) — цель правки:
+        # accent_color допустимо меняет тип null -> string, создание этих ключей допустимо.
+        # Также допустимы пути, созданные самим тестом осознанно ($applyInfo.Created).
+        $mapProblems = @($mapProblems | Where-Object {
+            $line = "$_"
+            foreach ($f in @('*display_mode*', '*accent_color*', '*follow_windows_accent*')) {
+                if ($line -like $f) { return $false }
+            }
+            if ($applyInfo -and $applyInfo.Created) {
                 foreach ($c in $applyInfo.Created) {
-                    if ($_ -like ("*{0}*" -f $c)) { $isCreated = $true }
+                    if ($line -like ("*{0}*" -f $c)) { return $false }
                 }
-                -not $isCreated
-            })
-        }
+            }
+            return $true
+        })
         if ($mapProblems.Count -eq 0) {
             Write-Result -Status 'PASS' -Id 'D8' -Message ("({0}) другие блоки settings.json не пострадали (сравнение ключей/типов с исходным)" -f $modeName)
         } else {
