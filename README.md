@@ -66,3 +66,16 @@ tools/
 .venv/bin/python tools/smoke_test.py                    # ядро: стратегии, списки, .bak
 QT_QPA_PLATFORM=offscreen tools/render_previews.py      # превью в previews/
 ```
+
+## Тестирование сборки (Windows)
+
+`Test-ZapretKawaii.ps1` — проверка сборки Zapret2 (PyQt6/PyInstaller) после
+каваи-оболочки: ядро winws2.exe, стратегии, тема и неизменность защищённых
+файлов. Только чтение + контролируемые правки settings.json с уникальными
+`.bak`. Отчёт: `settings\kawaii\test-report-<timestamp>.txt`.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Test-ZapretKawaii.ps1              # полный прогон
+powershell -ExecutionPolicy Bypass -File .\Test-ZapretKawaii.ps1 -NoNetwork   # без обращения в сеть
+powershell -ExecutionPolicy Bypass -File .\Test-ZapretKawaii.ps1 -AutoRestore # восстановить settings.json
+```
